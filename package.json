@@ -2,7 +2,7 @@
   "name": "global-cache-monorepo",
   "private": true,
   "version": "0.5.2",
-  "packageManager": "pnpm@12.11.2",
+  "packageManager": "pnpm@12.16.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vitalets/global-cache.git"
@@ -18,7 +18,7 @@
     "build": "turbo run build",
     "docs": "pnpm --filter @global-cache/website start",
     "docs:build": "pnpm --filter @global-cache/website build",
-    "deps": "npx npm-check-updates -i -p pnpm --packageFile=\"{package.json,packages/*/package.json,website/package.json}\" --format group,dep,repo --cooldown 1",
+    "deps": "npx npm-check-updates -i -p pnpm --packageFile=\"{package.json,packages/*/package.json,website/package.json}\" --interactiveSelect none --format group,dep,repo --cooldown 2",
     "test": "turbo run test --filter='./packages/*'"
   },
   "devDependencies": {
@@ -27,11 +27,11 @@
     "@playwright/test": "^1.64.1",
     "@release-it/keep-a-changelog": "^8.0.1",
     "@types/node": "^20.19.19",
-    "eslint": "^10.12.0",
+    "eslint": "^10.14.0",
     "eslint-plugin-playwright": "^2.12.1",
     "eslint-plugin-visual-complexity": "0.1.4",
     "globals": "^17.13.0",
-    "knip": "^6.41.0",
+    "knip": "^6.44.0",
     "lint-staged": "^17.6.0",
     "prettier": "^3.9.10",
     "publint": "^0.3.25",
@@ -40,10 +40,10 @@
     "remark-section-toc": "^1.0.0",
     "remark-toc": "^9.0.0",
     "remark-validate-links": "^13.1.0",
-    "turbo": "2.11.8",
+    "turbo": "2.11.10",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.2",
-    "vitest": "^5.0.4"
+    "typescript-eslint": "^8.72.1",
+    "vitest": "^5.0.5"
   },
   "prettier": {
     "tabWidth": 2,
