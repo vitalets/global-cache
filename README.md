@@ -35,17 +35,17 @@ When running E2E tests in parallel, you might need to:
 
 Global Cache makes all of this possible.
 
+## Documentation
+
+- [@global-cache/core](https://vitalets.github.io/global-cache/)
+- [@global-cache/playwright](https://vitalets.github.io/global-cache/playwright/)
+
 ## How it works
 
 The first worker to request a key computes its value. Concurrent workers wait for that computation
 and then receive the same cached result.
 
 ![Test runner workers sharing Global Cache](./website/static/img/how-it-works-core.png)
-
-## Documentation
-
-- [Core documentation](https://vitalets.github.io/global-cache/)
-- [Playwright integration](https://vitalets.github.io/global-cache/playwright/)
 
 ## License
 

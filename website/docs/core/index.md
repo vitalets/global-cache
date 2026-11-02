@@ -21,8 +21,8 @@ same result.
 
 Global Cache is organized as a framework-independent Core plus test-runner integrations:
 
-- [**Core**](https://www.npmjs.com/package/@global-cache/core) — the code client and server API.
-- [**Playwright**](https://www.npmjs.com/package/@global-cache/playwright) — Playwright integration for easier configuration and sharing data across workers.
+- [**@global-cache/core**](https://www.npmjs.com/package/@global-cache/core) — the code client and server API.
+- [**@global-cache/playwright**](https://www.npmjs.com/package/@global-cache/playwright) — Playwright integration for easier configuration and sharing data across workers.
 
 ## What Core provides
 
